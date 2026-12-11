@@ -43,9 +43,9 @@
 ---
 
 <p align="center">
-  ![GitHub stats](./profile/stats.svg)
+  <img src="./profile/stats.svg" alt="GitHub stats" />
   &nbsp;
-  ![GitHub streak](./profile/streak.svg)
+  <img src="./profile/streak.svg" alt="GitHub streak" />
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=EtiSandeep&style=flat-square&color=1D9E75&label=profile+views" />
